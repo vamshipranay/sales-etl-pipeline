@@ -1,0 +1,6 @@
+source_row,order_id,order_date,region,product,quantity,unit_price,discount_pct,customer_segment,status,rejection_reason
+8,1007,2026-01-15,Quebec,Wireless Mouse,,29.5,0,Consumer,Completed,quantity must be positive
+17,1015,2026-02-14,Ontario,Wireless Mouse,6,29.5,0,Consumer,Completed,duplicate order_id
+19,1017,2026-02-21,Alberta,USB-C Hub,-1,79.99,0,Consumer,Completed,quantity must be positive
+25,1023,not-a-date,Ontario,Laptop Stand,1,49.99,0,Consumer,Completed,invalid order_date
+26,1024,2026-03-18,Quebec,Wireless Mouse,4,29.5,0,,Completed,missing customer_segment
